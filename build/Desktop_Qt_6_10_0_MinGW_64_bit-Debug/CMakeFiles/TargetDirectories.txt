@@ -1,0 +1,5 @@
+E:/QtProjects/mp4_2/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/mp4_2.dir
+E:/QtProjects/mp4_2/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+E:/QtProjects/mp4_2/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+E:/QtProjects/mp4_2/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/mp4_2_autogen_timestamp_deps.dir
+E:/QtProjects/mp4_2/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/mp4_2_autogen.dir
